@@ -92,7 +92,7 @@ I fixed the speed to 3.4GHz using CpuFreq:
 
 The programs I used to stimulate the CPU are my stupid find prime number benchmarks which I did run on all CPUs I could find, including my cell phone, my router, Commodore 64 emulator and my HP48GX and HP50g calculators:
 
-        nadie@tina:~$ while true; do ~/admin/scripts/benchmark/benchmark.c 904500; sleep 10; done    #benchmark90
+        nadie@tina:~$ while true; do ~/admin/scripts/benchmark/benchmark.c 904500; sleep 6; done    #benchmark90
         Elapsed: 55.225s
         71588 prime numbers were found between 2 and 904500
         Elapsed: 54.968s
@@ -103,6 +103,12 @@ The programs I used to stimulate the CPU are my stupid find prime number benchma
         71588 prime numbers were found between 2 and 904500
         Elapsed: 55.031s
         71588 prime numbers were found between 2 and 904500
+
+The command is:
+           
+        while true; do ~/admin/scripts/benchmark/benchmark.c 904500; sleep 6; done #benchmark90
+           
+it pauses every 6 seconds. Two benchmarks can be overlapped in different consoles.
 
 That one is a very soft benchmark, very light on the CPU. It only uses one core. It is single threaded. You can use up all 4, 8 or however many cores you have by running it on 8 consoles at a time, or by launching it with a loop and the nohup command or an ampersand &.
 
@@ -146,4 +152,16 @@ Cheers!
 Good Luck!
 
 --jm
+
+APPENDIX: To force the CPU speed to a specific CPU CLOCK in Windows, it is easy. Open the search bar, type Control Panel, type "power" go to Power Managment or energy saving, and Edit the Balanced settings or whatever name it's called, or your current power proflie instead of that, and adjust the 100% and 5% maximum and minimum CPU Speed settings (Maximum Processor State) while running a benchmark, and running the free software CoreTemp (try to opt out of any free antivirus, pick the smallest download) and adjust the percentages to find the CPU CLOCK SPEED MULTIPLIER that you want. If the minimum speed matches the maximum speed, it will not throttle, but you might still need to run a benchmark to obtain the desired effect.
+I use 99% instead of 100% to disable Turbo. If you want to make the CPU Speed Fixed, you will probably want to avoid the "100%" setting.
+
+![Ejemplo Windows 1](pick_cpu_frequency_during_benchmark.png)
+
+In the following screenshot, the minimum matches the maximum and it doesn't throttle, but you might still need to run a benchmark:
+
+![Ejemplo Windows 2](pick_cpu_frequency_during_benchmark_minToMax.png)
+
+--jm
+APPENDIX date: 2026-12-17  13:17hs  UTC-3
 
