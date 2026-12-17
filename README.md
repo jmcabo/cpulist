@@ -105,9 +105,9 @@ The programs I used to stimulate the CPU are my stupid find prime number benchma
         71588 prime numbers were found between 2 and 904500
 
 The command is:
-           
+
         while true; do ~/admin/scripts/benchmark/benchmark.c 904500; sleep 6; done #benchmark90
-           
+
 it pauses every 6 seconds. Two benchmarks can be overlapped in different consoles.
 
 That one is a very soft benchmark, very light on the CPU. It only uses one core. It is single threaded. You can use up all 4, 8 or however many cores you have by running it on 8 consoles at a time, or by launching it with a loop and the nohup command or an ampersand &.
