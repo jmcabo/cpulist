@@ -153,7 +153,8 @@ Good Luck!
 
 --jm
 
-APPENDIX: To force the CPU speed to a specific CPU CLOCK in Windows, it is easy. Open the search bar, type Control Panel, type "power" go to Power Managment or energy saving, and Edit the Balanced settings or whatever name it's called, or your current power proflie instead of that, and adjust the 100% and 5% maximum and minimum CPU Speed settings (Maximum Processor State) while running a benchmark, and running the free software CoreTemp (try to opt out of any free antivirus, pick the smallest download) and adjust the percentages to find the CPU CLOCK SPEED MULTIPLIER that you want. If the minimum speed matches the maximum speed, it will not throttle, but you might still need to run a benchmark to obtain the desired effect.
+# APPENDIX: 
+To force the CPU speed to a specific CPU CLOCK in Windows, it is easy. Open the search bar, type Control Panel, type "power" go to Power Managment or energy saving, and Edit the Balanced settings or whatever name it's called, or your current power proflie instead of that, and adjust the 100% and 5% maximum and minimum CPU Speed settings (Maximum Processor State) while running a benchmark, and running the free software CoreTemp (try to opt out of any free antivirus, pick the smallest download) and adjust the percentages to find the CPU CLOCK SPEED MULTIPLIER that you want. If the minimum speed matches the maximum speed, it will not throttle, but you might still need to run a benchmark to obtain the desired effect.
 I use 99% instead of 100% to disable Turbo. If you want to make the CPU Speed Fixed, you will probably want to avoid the "100%" setting.
 
 ![Ejemplo Windows 1](pick_cpu_frequency_during_benchmark.png)
@@ -163,5 +164,6 @@ In the following screenshot, the minimum matches the maximum and it doesn't thro
 ![Ejemplo Windows 2](pick_cpu_frequency_during_benchmark_minToMax.png)
 
 --jm
+
 APPENDIX date: 2026-12-17  13:17hs  UTC-3
 
